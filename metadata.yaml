@@ -1,0 +1,5 @@
+name: astrbot_plugin_GamePush # 这是你的插件的唯一识别名。
+desc: 游戏信息推送插件，识别游戏名称并推送游戏信息。支持每日定时推送。 # 插件简短描述
+version: v1.1.5 # 插件版本号。格式：v1.1.1 或者 v1.1
+author: --sora-- # 作者
+repo: https://github.com/sora-yyds/astrbot_plugin_GamePush # 插件的仓库地址

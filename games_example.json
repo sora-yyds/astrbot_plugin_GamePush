@@ -1,0 +1,44 @@
+{
+  "原神": {
+    "name": "原神",
+    "description": "米哈游开发的开放世界冒险游戏，在提瓦特大陆上展开你的冒险之旅",
+    "download_link": "https://ys.mihoyo.com/",
+    "tags": ["开放世界", "RPG", "免费", "二次元"],
+    "aliases": ["原神", "genshin", "ys", "Genshin Impact"]
+  },
+  "崩坏星穹铁道": {
+    "name": "崩坏：星穹铁道",
+    "description": "米哈游开发的回合制RPG游戏，搭乘星穹列车，开启银河冒险之旅",
+    "download_link": "https://sr.mihoyo.com/",
+    "tags": ["回合制", "RPG", "免费", "科幻"],
+    "aliases": ["星穹铁道", "星铁", "starrail", "sr", "崩铁"]
+  },
+  "绝区零": {
+    "name": "绝区零",
+    "description": "米哈游开发的都市幻想动作游戏",
+    "download_link": "https://zzz.mihoyo.com/",
+    "tags": ["动作", "都市", "免费"],
+    "aliases": ["绝区零", "zzz", "zenless"]
+  },
+  "黑神话悟空": {
+    "name": "黑神话：悟空",
+    "description": "游戏科学开发的西游题材动作RPG游戏",
+    "download_link": "https://www.heishenhua.com/",
+    "tags": ["动作", "RPG", "西游", "单机"],
+    "aliases": ["黑神话", "悟空", "black myth"]
+  },
+  "艾尔登法环": {
+    "name": "艾尔登法环",
+    "description": "FromSoftware开发的开放世界动作RPG游戏",
+    "download_link": "https://store.steampowered.com/app/1245620/ELDEN_RING/",
+    "tags": ["魂系", "开放世界", "RPG", "单机"],
+    "aliases": ["艾尔登法环", "老头环", "elden ring", "eldenring"]
+  },
+  "赛博朋克2077": {
+    "name": "赛博朋克2077",
+    "description": "CD Projekt RED开发的开放世界RPG游戏",
+    "download_link": "https://store.steampowered.com/app/1091500/Cyberpunk_2077/",
+    "tags": ["开放世界", "RPG", "科幻", "单机"],
+    "aliases": ["赛博朋克", "2077", "cyberpunk", "cp2077"]
+  }
+}
